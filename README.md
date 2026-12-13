@@ -17,6 +17,7 @@ AI product leader in B2B SaaS, based in Bengaluru. I build AI that makes decisio
 | **Smart Recommendations**, MoEngage | Led the recommendation suite: item- and behaviour-based models marketers use in any channel without code | [Launch post](https://www.moengage.com/blog/smart-recommendations/) · [Docs](https://moengage.com/docs/user-guide/content/recommendations/getting-started/overview) |
 | **Buy Leads matchmaking**, IndiaMART | PM for the personalized recommender that ranks buyer requests for each supplier; an INFORMS IAAA 2021 finalist | [IAAA 2021 finalist](https://pubsonline.informs.org/do/10.1287/LYTX.2021.04.26n/full/) |
 | **Buyer communication decisioning**, IndiaMART | Decision frameworks for telecalling and remarketing, and the rapid pivot to IVR and crowdsourced workflows during the lockdown | — |
+| **Field Force Tracking**, Qandle | Led development and deployment of the field-force tracking module (GPS attendance and location-verified check-ins), and trained client field teams to use it | [Field Force Tracking](https://www.qandle.com/field-force-tracking-software.html) |
 
 ## What I've built on my own
 
