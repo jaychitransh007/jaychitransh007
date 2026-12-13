@@ -11,7 +11,7 @@ AI product leader in B2B SaaS, based in Bengaluru. I build AI that makes decisio
 
 | Product | My role | Read more |
 | --- | --- | --- |
-| **Merlin AI**, MoEngage | Took MoEngage's generative AI suite from zero to launch: copywriting that learns from past campaign performance, growing into agents for content, segments and journeys | [Launch post](https://www.moengage.com/blog/introducing-merlin-ai-generative-ai-engine) · [Merlin AI today](https://www.moengage.com/capabilities/merlin-ai/) |
+| **Merlin AI**, MoEngage | Took MoEngage's generative AI suite from zero to launch: copywriting that learns from past campaign performance, growing into agents for content, segments and journeys | [Launch post](https://www.moengage.com/blog/introducing-merlin-ai-generative-ai-engine)
 | **AI Decisioning Agent**, MoEngage | Built the agent that chooses the product, channel, message and timing for each customer, within goals and guardrails the marketer sets | [Campaign Decisioning](https://www.moengage.com/?p=75584) |
 | **Sherpa AI**, MoEngage | Led and grew MoEngage's predictive AI line: send-time, content and channel optimization | [Sherpa](https://moengage.com/sherpa) · [OYO data story](https://www.moengage.com/blog/oyo-increases-quarter-on-quarter-ctr-by-15-percent-with-sherpa/) |
 | **Smart Recommendations**, MoEngage | Led the recommendation suite: item- and behaviour-based models marketers use in any channel without code | [Launch post](https://www.moengage.com/blog/smart-recommendations/) · [Docs](https://moengage.com/docs/user-guide/content/recommendations/getting-started/overview) |
