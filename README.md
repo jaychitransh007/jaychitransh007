@@ -34,7 +34,7 @@ Award-winning AI hackathon projects at MoEngage.
 
 | Year | Award | What I built | Post |
 | --- | --- | --- | --- |
-| 2023 | Second runner-up | **GeneAI**: generative virtual try-on for MoEngage's web personalization. Shoppers who opt in see catalog tops on their own photo, on the website and in campaigns. | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7083648462256287744/) |
+| 2023 | Second runner-up | Generative virtual try-on for MoEngage's web personalization. Shoppers who opt in see catalog tops on their own photo, on the website and in campaigns. | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7083648462256287744/) |
 | 2022 | "Wolf of Wall Street" category award, for the biggest business impact and new revenue streams | A proof of concept that ensembled the ML systems behind each campaign lever into one decision layer. It became the baseline for MoEngage's autonomous campaign decisioning platform. | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:6976604086578130944/) |
 
 ## How I think about AI products
